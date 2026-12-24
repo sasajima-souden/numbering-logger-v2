@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "https://sasajima-souden.github.io/numbering-logger-v2/static/css/main.16325ce2.css",
-    "main.js": "https://sasajima-souden.github.io/numbering-logger-v2/static/js/main.bae79720.js",
+    "main.css": "https://sasajima-souden.github.io/numbering-logger-v2/static/css/main.58742c4d.css",
+    "main.js": "https://sasajima-souden.github.io/numbering-logger-v2/static/js/main.733d1d54.js",
     "static/media/yoko_b_white.png": "https://sasajima-souden.github.io/numbering-logger-v2/static/media/yoko_b_white.132f31826ef815a67dc2.png",
     "index.html": "https://sasajima-souden.github.io/numbering-logger-v2/index.html",
-    "main.16325ce2.css.map": "https://sasajima-souden.github.io/numbering-logger-v2/static/css/main.16325ce2.css.map",
-    "main.bae79720.js.map": "https://sasajima-souden.github.io/numbering-logger-v2/static/js/main.bae79720.js.map"
+    "main.58742c4d.css.map": "https://sasajima-souden.github.io/numbering-logger-v2/static/css/main.58742c4d.css.map",
+    "main.733d1d54.js.map": "https://sasajima-souden.github.io/numbering-logger-v2/static/js/main.733d1d54.js.map"
   },
   "entrypoints": [
-    "static/css/main.16325ce2.css",
-    "static/js/main.bae79720.js"
+    "static/css/main.58742c4d.css",
+    "static/js/main.733d1d54.js"
   ]
 }
